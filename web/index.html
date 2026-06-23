@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pac-Man — Web Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>PAC-MAN</h1>
+    <div id="hud">
+      <span id="score">Score: 0</span>
+      <span id="lives">Lives: ◉ ◉ ◉</span>
+    </div>
+    <canvas id="game" width="600" height="600"></canvas>
+    <p class="help">
+      Move with <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or the arrow keys.
+      <kbd>Space</kbd> to start / restart. Eat the big pellets to turn the ghosts blue.
+    </p>
+    <p class="credit">
+      Web port of the original C++/OpenGL Pac-Man by Patricia Terol.
+    </p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
